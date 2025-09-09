@@ -1,0 +1,126 @@
+@import url("https://fonts.googleapis.com/css2?family=Bungee&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Righteous&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+
+:root {
+  color-scheme: light dark;
+}
+
+.font-family {
+  font-family: "Righteous";
+}
+
+nav {
+  font-family: "Poppins", sans-serif;
+}
+
+/* body {
+  background-color: light-dark(#f5f4f0, #21242b);
+  color: light-dark(#21211f, #eee);
+} */
+
+.colerous {
+  width: 98vw;
+  height: 100vh;
+  overflow: hidden;
+  position: relative;
+}
+
+.colerous .list .item {
+  position: absolute;
+  inset: 0 0 0 0;
+}
+
+.colerous .list .item img {
+  object-fit: cover;
+}
+
+.titleh {
+  top: -480px;
+  position: relative;
+}
+
+.btn-view {
+  top: -300px;
+  position: relative;
+}
+
+.next-home p {
+  top: -150px;
+}
+.next-home img {
+  top: -140px;
+}
+
+.colerous .list .item:nth-child(1) {
+  z-index: 1;
+}
+
+.colerous .list .item:nth-child(1) .titleh,
+.colerous .list .item:nth-child(1) .btn-view,
+.colerous .list .item:nth-child(1) .next-home {
+  transform: translateY(50px);
+  filter: blur(20px);
+  opacity: 0;
+  animation: HOLA 0.5s 1s linear 1 forwards;
+}
+
+@keyframes HOLA {
+  to {
+    opacity: 1;
+    filter: blur(0);
+    transform: translateY(0);
+  }
+}
+
+.colerous .list .item:nth-child(1) .titleh {
+  animation-delay: 1.3s;
+}
+
+/* Effect next click */
+.colerous .list .item:nth-child(1) {
+  width: 150px;
+  height: 220px;
+  position: absolute;
+  left: 50%;
+  bottom: 50px;
+  border-radius: 20px;
+  animation: showImage 0.5s linear 1 forwards;
+}
+
+@keyframes showImage {
+  to {
+    width: 100%;
+    height: 100%;
+    left: 0;
+    bottom: 0;
+    border-radius: 0;
+  }
+}
+
+.colerous.prev .list .item:nth-child(2) .titleh,
+.colerous.prev .list .item:nth-child(2) .btn-view,
+.colerous.prev .list .item:nth-child(2) .next-home {
+  animation: contentOut 1.5s linear 1 forwards;
+}
+
+@keyframes contentOut {
+  to {
+    transform: translateY(-150px);
+    filter: blur(20px);
+    opacity: 0;
+  }
+}
+
+.door {
+  margin-left: -80px;
+  margin-top: -2px;
+  padding-bottom: 124px;
+}
+
+.door p {
+  margin-top: -60px;
+  margin-left: 75px;
+  font-size: 1.6rem;
+  font-family: "poppins";
+}
